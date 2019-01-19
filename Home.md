@@ -1,1 +1,1 @@
-Welcome to the personal-blog wiki!
+Just a copy of [my blog](https://github.com/Hunter-Gu/personal-blog)!
