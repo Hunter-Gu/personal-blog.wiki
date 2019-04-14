@@ -460,5 +460,5 @@ exec()
 
 ## 参考
 
-- [深入理解 ES6](https://book.douban.com/subject/27072230/)
-- [ECMAScript 6 入门](https://book.douban.com/subject/27127030/)
+[深入理解 ES6](https://book.douban.com/subject/27072230/)
+[ECMAScript 6 入门](https://book.douban.com/subject/27127030/)
